@@ -1,0 +1,28 @@
+# Віртуальне середовище
+.venv/
+venv/
+env/
+
+# Кеш Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Кеш інструментів
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Файли, які генеруються під час запуску ЛР №1
+# (база з хешами та журнал входів не повинні потрапляти в репозиторій)
+labs/lab01/data/users.csv
+labs/lab01/data/log.json
+
+# Звіти, які генерує утиліта ЛР №2
+labs/lab02/data/**/ssl_expiry_report.*
+
+# Системні файли
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

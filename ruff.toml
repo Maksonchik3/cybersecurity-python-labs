@@ -1,0 +1,27 @@
+# Спільні налаштування Ruff для всіх лабораторних робіт.
+line-length = 79
+target-version = "py310"
+
+[lint]
+select = [
+    "E",   # pycodestyle: помилки стилю PEP-8
+    "W",   # pycodestyle: попередження
+    "F",   # pyflakes: невикористані імпорти, змінні тощо
+    "I",   # isort: порядок імпортів
+    "N",   # pep8-naming: правила іменування
+    "D",   # pydocstyle: наявність і формат docstring
+    "B",   # flake8-bugbear: типові логічні помилки
+    "UP",  # pyupgrade: сучасний синтаксис Python
+    "SIM", # flake8-simplify: спрощення конструкцій
+    "C90", # mccabe: складність функцій
+]
+
+[lint.pydocstyle]
+convention = "pep257"
+
+[lint.mccabe]
+max-complexity = 10
+
+[format]
+quote-style = "double"
+indent-style = "space"
