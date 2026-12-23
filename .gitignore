@@ -26,3 +26,9 @@ labs/lab02/data/**/ssl_expiry_report.*
 Thumbs.db
 .idea/
 .vscode/
+
+# База SQLite ЛР №3 (створюється з schema.sql та seed.json)
+labs/lab03/data/*.sqlite3
+labs/lab03/data/*.sqlite3-*
+labs/lab03/data/*.db
+labs/lab03/data/*.db-*

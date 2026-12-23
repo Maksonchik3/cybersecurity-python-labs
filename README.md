@@ -9,8 +9,13 @@
 |---|---|---|
 | [№1](labs/lab01) | Основи Python, Git та стандарти стилю коду | `python -m labs.lab01.main` |
 | [№2](labs/lab02) | Консольні утиліти для задач кібербезпеки (монітор SSL/TLS сертифікатів) | `python -m labs.lab02.main demo` / `analyze` |
+| [№3](labs/lab03) | Вебзастосунок на FastAPI та SQLite | `python -m labs.lab03.seed`, `uvicorn labs.lab03.main:app` |
+| [№4](labs/lab04) | Клієнт NVD API та автоматизовані тести | `python -m labs.lab04.main --cve ...` |
+| [№5](labs/lab05) | Парсинг HTML та аналіз даних | `python -m labs.lab05.main --input-dir ... --output-dir ...` |
 
 ## Підготовка середовища
+
+Для ЛР №4 і №5 потрібен Python 3.12 або новіший.
 
 ```bash
 python -m venv .venv
@@ -26,6 +31,7 @@ pip install -r requirements.txt
 ```bash
 ruff check .
 ruff format --check .
+python -m pytest labs -q
 ```
 
 Налаштування Ruff — у файлі `ruff.toml` (довжина рядка 79 символів,
